@@ -190,6 +190,7 @@
 - [ReadKit](http://readkitapp.com) - RSS reader.
 - [Rectangle](https://github.com/rxhanson/Rectangle) - Move and resize windows in macOS using keyboard shortcuts or snap areas.
 - [Reeder](http://reederapp.com) - RSS reader.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Rhea](https://github.com/timonus/Rhea) - macOS app to manage Bluetooth connections.
 - [rktmachine](https://github.com/woofwoofinc/rktmachine) - Docker alternative rkt-based app container runtime.
 - [Rocket](http://matthewpalmer.net/rocket) - Emoji shortcut picker.
